@@ -1,0 +1,36 @@
+# ZenFlow App
+
+ZenFlow este un tool modern de management al proiectelor, construit cu Next.js și React, menit să ajute echipele să-și organizeze munca simplu și eficient, inspirat de funcționalitățile unor aplicații precum Trello.
+
+---
+
+## Funcționalități principale
+
+- **Board-uri și liste personalizabile:** Creează board-uri pentru proiectele tale și organizează task-urile în liste (ex: To Do, In Progress, Done)
+- **Card-uri detaliate:** Fiecare task poate avea descriere, deadline, etichete, comentarii și membri asignați
+- **Drag & drop:** Mută card-urile între liste cu ușurință folosind drag and drop
+- **Colaborare în timp real:** Actualizări sincronizate instant pentru toți membrii echipei
+- **Autentificare și autorizare:** Sisteme de login și permisiuni personalizate pentru utilizatori
+- **Notificări:** Alerte pentru schimbări importante și deadline-uri apropiate
+- **Dashboard intuitiv:** Vizualizare generală a progresului pe proiecte multiple
+
+---
+
+## Tehnologii folosite
+
+- **Next.js** – framework React cu suport server-side rendering și optimizări SEO
+- **React DnD** – pentru funcționalitatea drag & drop
+- **Node.js / Express** – backend API (dacă există)
+- **MongoDB / PostgreSQL** – bază de date pentru stocarea datelor (configurabil)
+- **JWT** – pentru autentificare securizată
+- **Vercel** – platforma de deploy și hosting
+
+---
+
+## Instalare și rulare locală
+
+1. Clonează repository-ul:
+
+```bash
+git clone https://github.com/danapit09/zenflow-app.git
+cd zenflow-app
